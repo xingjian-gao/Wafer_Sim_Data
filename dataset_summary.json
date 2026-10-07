@@ -1,0 +1,552 @@
+{
+  "seed": 42,
+  "geometry_csv": "B:\\HW_ReliabilityPrediction\\Data\\wafer_geo_13x10_shot_3x4_die.csv",
+  "die_shape": [
+    40,
+    39
+  ],
+  "shot_shape": [
+    10,
+    13
+  ],
+  "shot_die_rows": 4,
+  "shot_die_cols": 3,
+  "n_valid_dies": 840,
+  "n_active_shots": 70,
+  "n_lots": 20,
+  "n_wafers_per_lot": 25,
+  "total_wafers": 500,
+  "channel_names": [
+    "ExistenceClass",
+    "MS",
+    "VCD",
+    "CBCD",
+    "OVL",
+    "Space",
+    "V_Ramp"
+  ],
+  "lot_ids": [
+    "lot_001",
+    "lot_002",
+    "lot_003",
+    "lot_004",
+    "lot_005",
+    "lot_006",
+    "lot_007",
+    "lot_008",
+    "lot_009",
+    "lot_010",
+    "lot_011",
+    "lot_012",
+    "lot_013",
+    "lot_014",
+    "lot_015",
+    "lot_016",
+    "lot_017",
+    "lot_018",
+    "lot_019",
+    "lot_020"
+  ],
+  "lot_summaries": [
+    {
+      "lot_id": "lot_001",
+      "lot_index": 1,
+      "lot_seed": 383329927,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.16655712056921687,
+        "VCD": -0.2807530501118206,
+        "CBCD": -0.16590758054097327,
+        "OVL": 0.06142648918909979,
+        "V_Ramp": -1.0963733713254202
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9817200935782469,
+      "class_counts": {
+        "1": 166,
+        "2": 1917,
+        "3": 18917
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_001\\mat\\lot_001.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_001\\figures"
+    },
+    {
+      "lot_id": "lot_002",
+      "lot_index": 2,
+      "lot_seed": 3324115916,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.2714524304259534,
+        "VCD": 0.25898115935830335,
+        "CBCD": 0.4378331404218428,
+        "OVL": 0.5133478368439507,
+        "V_Ramp": -0.8309058175354345
+      },
+      "space_min_valid": 0.0007365017081610858,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9830899970790422,
+      "class_counts": {
+        "1": 39,
+        "2": 1869,
+        "3": 19092
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_002\\mat\\lot_002.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_002\\figures"
+    },
+    {
+      "lot_id": "lot_003",
+      "lot_index": 3,
+      "lot_seed": 2811363264,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.36681449035955715,
+        "VCD": -0.14730344218902142,
+        "CBCD": -0.4334552348458363,
+        "OVL": -0.5109657576610043,
+        "V_Ramp": 0.4427235005463113
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9816637573308937,
+      "class_counts": {
+        "1": 41,
+        "2": 1261,
+        "3": 19698
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_003\\mat\\lot_003.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_003\\figures"
+    },
+    {
+      "lot_id": "lot_004",
+      "lot_index": 4,
+      "lot_seed": 1884968544,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.10196291487735532,
+        "VCD": 0.0038144940901049243,
+        "CBCD": -0.13742169392530673,
+        "OVL": -0.11105707190600575,
+        "V_Ramp": -0.5177538477597787
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 39.43513107299805,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9830483025843303,
+      "class_counts": {
+        "1": 44,
+        "2": 1749,
+        "3": 19207
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_004\\mat\\lot_004.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_004\\figures"
+    },
+    {
+      "lot_id": "lot_005",
+      "lot_index": 5,
+      "lot_seed": 1859786275,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.7137933776172809,
+        "VCD": 0.02569394731236149,
+        "CBCD": 0.1235516708640607,
+        "OVL": 0.2569438811990291,
+        "V_Ramp": -0.23741134824698273
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 38.51332473754883,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9810779465482669,
+      "class_counts": {
+        "1": 182,
+        "2": 1419,
+        "3": 19399
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_005\\mat\\lot_005.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_005\\figures"
+    },
+    {
+      "lot_id": "lot_006",
+      "lot_index": 6,
+      "lot_seed": 3687649985,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.28795841603662453,
+        "VCD": 0.043657987777431954,
+        "CBCD": 0.4064631525129805,
+        "OVL": 0.11930113893375983,
+        "V_Ramp": -0.31841869948582335
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9841176303088365,
+      "class_counts": {
+        "1": 153,
+        "2": 2607,
+        "3": 18240
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_006\\mat\\lot_006.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_006\\figures"
+    },
+    {
+      "lot_id": "lot_007",
+      "lot_index": 7,
+      "lot_seed": 369133708,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.27254829136635517,
+        "VCD": -0.16481438003033802,
+        "CBCD": -0.05611757255445276,
+        "OVL": 0.5630909369380234,
+        "V_Ramp": -0.05659578370852095
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 39.450809478759766,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.982467435283904,
+      "class_counts": {
+        "1": 146,
+        "2": 2046,
+        "3": 18808
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_007\\mat\\lot_007.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_007\\figures"
+    },
+    {
+      "lot_id": "lot_008",
+      "lot_index": 8,
+      "lot_seed": 2995172877,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.09520071911454113,
+        "VCD": -0.11270973467050305,
+        "CBCD": -0.06212383754537379,
+        "OVL": -1.0313648104551663,
+        "V_Ramp": 0.3533967512062832
+      },
+      "space_min_valid": 0.11306831240653992,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9796525708970977,
+      "class_counts": {
+        "1": 56,
+        "2": 1231,
+        "3": 19713
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_008\\mat\\lot_008.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_008\\figures"
+    },
+    {
+      "lot_id": "lot_009",
+      "lot_index": 9,
+      "lot_seed": 865305066,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.1104023340172055,
+        "VCD": 0.3088416193439569,
+        "CBCD": 0.27075123482377267,
+        "OVL": 0.15120133910407876,
+        "V_Ramp": -0.45269706771333523
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9811804477124658,
+      "class_counts": {
+        "1": 33,
+        "2": 1553,
+        "3": 19414
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_009\\mat\\lot_009.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_009\\figures"
+    },
+    {
+      "lot_id": "lot_010",
+      "lot_index": 10,
+      "lot_seed": 404488628,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.7693289313619355,
+        "VCD": -0.2154050489451163,
+        "CBCD": 0.6674545406075156,
+        "OVL": -0.3794299381075097,
+        "V_Ramp": -0.49999878603572684
+      },
+      "space_min_valid": 0.763211190700531,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.982703348360125,
+      "class_counts": {
+        "1": 9,
+        "2": 1839,
+        "3": 19152
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_010\\mat\\lot_010.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_010\\figures"
+    },
+    {
+      "lot_id": "lot_011",
+      "lot_index": 11,
+      "lot_seed": 2261209995,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.34184434577369116,
+        "VCD": -0.5115359657424053,
+        "CBCD": 0.4447908845353581,
+        "OVL": 1.3560728005064395,
+        "V_Ramp": -0.3163369935248029
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9811817781308553,
+      "class_counts": {
+        "1": 218,
+        "2": 2098,
+        "3": 18684
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_011\\mat\\lot_011.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_011\\figures"
+    },
+    {
+      "lot_id": "lot_012",
+      "lot_index": 12,
+      "lot_seed": 4190266092,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.3568998642099523,
+        "VCD": -0.003731949540557552,
+        "CBCD": -0.3569569198960391,
+        "OVL": 0.1551292784288796,
+        "V_Ramp": -0.44317620125499846
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 39.8250846862793,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9834473564936361,
+      "class_counts": {
+        "1": 123,
+        "2": 2265,
+        "3": 18612
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_012\\mat\\lot_012.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_012\\figures"
+    },
+    {
+      "lot_id": "lot_013",
+      "lot_index": 13,
+      "lot_seed": 3160032368,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.32352379805187453,
+        "VCD": 0.4392699501291128,
+        "CBCD": 0.21180823280035685,
+        "OVL": -0.3104054278965494,
+        "V_Ramp": -0.46208357623397917
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.980521489826824,
+      "class_counts": {
+        "1": 13,
+        "2": 1137,
+        "3": 19850
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_013\\mat\\lot_013.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_013\\figures"
+    },
+    {
+      "lot_id": "lot_014",
+      "lot_index": 14,
+      "lot_seed": 3269070126,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.09945938801547802,
+        "VCD": -0.3507128907009696,
+        "CBCD": 0.39016440814368275,
+        "OVL": 0.19224183984111862,
+        "V_Ramp": -0.5446609287475326
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 39.58974075317383,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9834128193316344,
+      "class_counts": {
+        "1": 111,
+        "2": 1536,
+        "3": 19353
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_014\\mat\\lot_014.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_014\\figures"
+    },
+    {
+      "lot_id": "lot_015",
+      "lot_index": 15,
+      "lot_seed": 3081541439,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.140469989222448,
+        "VCD": -0.4937997727262743,
+        "CBCD": 0.13415756193171174,
+        "OVL": -0.12848983744545192,
+        "V_Ramp": 0.1965446191090917
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 39.149147033691406,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9833961154036556,
+      "class_counts": {
+        "1": 66,
+        "2": 1420,
+        "3": 19514
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_015\\mat\\lot_015.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_015\\figures"
+    },
+    {
+      "lot_id": "lot_016",
+      "lot_index": 16,
+      "lot_seed": 3376120482,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.482541505708137,
+        "VCD": -0.15636291953991954,
+        "CBCD": 0.009859746833145168,
+        "OVL": -0.45879279347395935,
+        "V_Ramp": 0.548231544105545
+      },
+      "space_min_valid": 0.29361692070961,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9813543754531945,
+      "class_counts": {
+        "1": 38,
+        "2": 1506,
+        "3": 19456
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_016\\mat\\lot_016.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_016\\figures"
+    },
+    {
+      "lot_id": "lot_017",
+      "lot_index": 17,
+      "lot_seed": 2204291346,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.3470691840102072,
+        "VCD": 0.22770261322905383,
+        "CBCD": -0.09931608635480738,
+        "OVL": -1.0730108454333545,
+        "V_Ramp": 0.08020725763873193
+      },
+      "space_min_valid": 0.32068777084350586,
+      "space_max_valid": 39.16761016845703,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9842190487555645,
+      "class_counts": {
+        "1": 29,
+        "2": 1530,
+        "3": 19441
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_017\\mat\\lot_017.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_017\\figures"
+    },
+    {
+      "lot_id": "lot_018",
+      "lot_index": 18,
+      "lot_seed": 550243861,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": 0.011318722655712777,
+        "VCD": -0.2601814246388097,
+        "CBCD": -0.11120417514482356,
+        "OVL": 0.16301371423678798,
+        "V_Ramp": -0.5695155290011434
+      },
+      "space_min_valid": 0.3190586268901825,
+      "space_max_valid": 39.63138961791992,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9815161125103753,
+      "class_counts": {
+        "1": 10,
+        "2": 1284,
+        "3": 19706
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_018\\mat\\lot_018.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_018\\figures"
+    },
+    {
+      "lot_id": "lot_019",
+      "lot_index": 19,
+      "lot_seed": 3606691181,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.6818245381367473,
+        "VCD": -0.2702297560275711,
+        "CBCD": -0.2101014121927096,
+        "OVL": -0.24077123575696827,
+        "V_Ramp": 0.29793470578267534
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9800796813926705,
+      "class_counts": {
+        "1": 133,
+        "2": 1749,
+        "3": 19118
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_019\\mat\\lot_019.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_019\\figures"
+    },
+    {
+      "lot_id": "lot_020",
+      "lot_index": 20,
+      "lot_seed": 1934392872,
+      "n_wafers": 25,
+      "lot_bias": {
+        "MS": -0.08979974185935445,
+        "VCD": 0.24991219903215897,
+        "CBCD": 0.16856052461567533,
+        "OVL": -0.8288983302307387,
+        "V_Ramp": -0.018845309070328074
+      },
+      "space_min_valid": 0.0,
+      "space_max_valid": 40.0,
+      "v_ramp_min_valid": 0.0,
+      "v_ramp_max_valid": 20.0,
+      "space_v_ramp_corr": -0.9831682175842729,
+      "class_counts": {
+        "1": 67,
+        "2": 1827,
+        "3": 19106
+      },
+      "mat_path": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_020\\mat\\lot_020.mat",
+      "figure_dir": "B:\\HW_ReliabilityPrediction\\Data\\wafer_sim_output_v2\\lot_020\\figures"
+    }
+  ]
+}

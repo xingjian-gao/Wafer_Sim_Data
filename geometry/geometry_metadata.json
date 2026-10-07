@@ -1,0 +1,16 @@
+{
+  "geometry_csv_source": "B:\\HW_ReliabilityPrediction\\Data\\wafer_geo_13x10_shot_3x4_die.csv",
+  "die_shape": [
+    40,
+    39
+  ],
+  "shot_shape": [
+    10,
+    13
+  ],
+  "shot_die_rows": 4,
+  "shot_die_cols": 3,
+  "n_valid_dies": 840,
+  "n_active_shots": 70,
+  "n_complete_shots": 70
+}
