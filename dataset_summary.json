@@ -1,0 +1,20 @@
+{
+  "yield_score_cutoff": 1.2617525676222372,
+  "reliability_score_cutoff": 0.8464173718452525,
+  "valid_dies": 420000,
+  "forced_defect_dies": 210,
+  "yield_fail_rate": 0.01,
+  "reliability_fail_rate": 0.0595,
+  "reliability_fail_given_yield_pass": 0.05,
+  "total_wafers": 500,
+  "die_shape": [
+    40,
+    39
+  ],
+  "shot_shape": [
+    10,
+    13
+  ],
+  "valid_dies_per_wafer": 840,
+  "active_shots_per_wafer": 70
+}

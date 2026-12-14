@@ -1,0 +1,3432 @@
+{
+  "die": {
+    "vbd": {
+      "V1M1_VBDShotLvl_T1": {
+        "eta_target": 8.47,
+        "beta_target": 14.25,
+        "eta_fit": 8.473177879112724,
+        "beta_fit": 14.254100529453455,
+        "vmin_reference": 6.46,
+        "below_reference_rate": 0.01913095238095238
+      },
+      "V1M1_VBDShotLvl_T2": {
+        "eta_target": 10.61,
+        "beta_target": 17.56,
+        "eta_fit": 10.617519313486941,
+        "beta_fit": 17.468925870496534,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.014238095238095239
+      },
+      "V1M1_VBDShotLvl_T3": {
+        "eta_target": 12.58,
+        "beta_target": 18.21,
+        "eta_fit": 12.592010240499873,
+        "beta_fit": 18.444827358293182,
+        "vmin_reference": 9.4,
+        "below_reference_rate": 0.0035547619047619048
+      },
+      "V1M1_VBDShotLvl_T4": {
+        "eta_target": 14.66,
+        "beta_target": 20.63,
+        "eta_fit": 14.639029622807477,
+        "beta_fit": 20.83941332963345,
+        "vmin_reference": 11.94,
+        "below_reference_rate": 0.01325
+      },
+      "V2M2_VBDShotLvl_T1": {
+        "eta_target": 8.1,
+        "beta_target": 18.06,
+        "eta_fit": 8.10000690216538,
+        "beta_fit": 17.77670288526725,
+        "vmin_reference": 6.25,
+        "below_reference_rate": 0.01005952380952381
+      },
+      "V2M2_VBDShotLvl_T2": {
+        "eta_target": 8.51,
+        "beta_target": 17.91,
+        "eta_fit": 8.48495847277845,
+        "beta_fit": 17.366510599581925,
+        "vmin_reference": 7.3,
+        "below_reference_rate": 0.07105
+      },
+      "V2M2_VBDShotLvl_T3": {
+        "eta_target": 11.04,
+        "beta_target": 20.58,
+        "eta_fit": 11.009416495193609,
+        "beta_fit": 20.092644812274834,
+        "vmin_reference": 9.4,
+        "below_reference_rate": 0.039857142857142855
+      },
+      "V2M2_VBDShotLvl_T4": {
+        "eta_target": 12.68,
+        "beta_target": 26.48,
+        "eta_fit": 12.67863766389925,
+        "beta_fit": 26.474141197023485,
+        "vmin_reference": 11.08,
+        "below_reference_rate": 0.02806904761904762
+      },
+      "V3M3_VBDShotLvl_T1": {
+        "eta_target": 9.81,
+        "beta_target": 20.5,
+        "eta_fit": 9.806667919196261,
+        "beta_fit": 20.65733700558065,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.0352
+      },
+      "V3M3_VBDShotLvl_T2": {
+        "eta_target": 8.38,
+        "beta_target": 22.55,
+        "eta_fit": 8.413209976793825,
+        "beta_fit": 23.432005093909247,
+        "vmin_reference": 7.3,
+        "below_reference_rate": 0.03313571428571429
+      },
+      "V3M3_VBDShotLvl_T3": {
+        "eta_target": 10.62,
+        "beta_target": 15.41,
+        "eta_fit": 10.628590769764832,
+        "beta_fit": 15.748712465975219,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.022326190476190475
+      },
+      "V3M3_VBDShotLvl_T4": {
+        "eta_target": 12.39,
+        "beta_target": 15.19,
+        "eta_fit": 12.3787188577662,
+        "beta_fit": 15.372555468802583,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.00165
+      },
+      "V3M3_VBDShotLvl_T5": {
+        "eta_target": 8.94,
+        "beta_target": 18.81,
+        "eta_fit": 8.953964803907796,
+        "beta_fit": 19.287069241202214,
+        "vmin_reference": 7.51,
+        "below_reference_rate": 0.03144761904761905
+      },
+      "V3M3_VBDShotLvl_T6": {
+        "eta_target": 9.51,
+        "beta_target": 20.13,
+        "eta_fit": 9.491165919036213,
+        "beta_fit": 20.085045148624538,
+        "vmin_reference": 7.93,
+        "below_reference_rate": 0.026257142857142857
+      },
+      "V3M3_VBDShotLvl_T7": {
+        "eta_target": 10.78,
+        "beta_target": 17.59,
+        "eta_fit": 10.744331801407244,
+        "beta_fit": 17.314087108634546,
+        "vmin_reference": 8.14,
+        "below_reference_rate": 0.00765952380952381
+      },
+      "V4M4_VBDShotLvl_T1": {
+        "eta_target": 10.31,
+        "beta_target": 15.99,
+        "eta_fit": 10.290151374778809,
+        "beta_fit": 16.305840336281854,
+        "vmin_reference": 7.91,
+        "below_reference_rate": 0.012692857142857143
+      },
+      "V4M4_VBDShotLvl_T2": {
+        "eta_target": 9.08,
+        "beta_target": 18.3,
+        "eta_fit": 9.09543209409495,
+        "beta_fit": 18.613208517254197,
+        "vmin_reference": 7.2,
+        "below_reference_rate": 0.013883333333333333
+      },
+      "V4M4_VBDShotLvl_T3": {
+        "eta_target": 10.53,
+        "beta_target": 19.96,
+        "eta_fit": 10.548158394676417,
+        "beta_fit": 20.1704616482141,
+        "vmin_reference": 8.52,
+        "below_reference_rate": 0.013747619047619048
+      },
+      "V4M4_VBDShotLvl_T4": {
+        "eta_target": 11.54,
+        "beta_target": 21.15,
+        "eta_fit": 11.609862957188769,
+        "beta_fit": 22.268690552738896,
+        "vmin_reference": 9.44,
+        "below_reference_rate": 0.011133333333333334
+      }
+    },
+    "rchain": {
+      "V1_RChainShotLvl_T1": {
+        "mean_target": 555000.0,
+        "std_target": 21000.0,
+        "mean_actual": 555296.579375372,
+        "std_actual": 22855.176033241725
+      },
+      "V1_RChainShotLvl_T2": {
+        "mean_target": 551000.0,
+        "std_target": 20000.0,
+        "mean_actual": 551919.0439787946,
+        "std_actual": 24317.721994887055
+      },
+      "V2_RChainShotLvl_T1": {
+        "mean_target": 518000.0,
+        "std_target": 22000.0,
+        "mean_actual": 517522.4008409226,
+        "std_actual": 23391.09128868974
+      },
+      "V2_RChainShotLvl_T2": {
+        "mean_target": 509000.0,
+        "std_target": 18000.0,
+        "mean_actual": 508664.81735870533,
+        "std_actual": 21186.386439469094
+      },
+      "V3_RChainShotLvl_T1": {
+        "mean_target": 505000.0,
+        "std_target": 22000.0,
+        "mean_actual": 503220.1246190476,
+        "std_actual": 23431.484845818377
+      },
+      "V3_RChainShotLvl_T2": {
+        "mean_target": 495000.0,
+        "std_target": 23000.0,
+        "mean_actual": 495320.63969285716,
+        "std_actual": 24424.6193190794
+      },
+      "V4_RChainShotLvl_T1": {
+        "mean_target": 476000.0,
+        "std_target": 23000.0,
+        "mean_actual": 477494.31459255953,
+        "std_actual": 24521.38805409992
+      },
+      "V4_RChainShotLvl_T2": {
+        "mean_target": 462000.0,
+        "std_target": 23000.0,
+        "mean_actual": 461540.5414215774,
+        "std_actual": 25508.27491024213
+      }
+    },
+    "correlations": {
+      "vbd_same_layer": 0.6377722147691086,
+      "vbd_cross_layer": 0.18372128420404185,
+      "rchain_same_test_cross_layer": 0.49925966004005873,
+      "rchain_same_layer_cross_test": 0.28601457478516057,
+      "vbd_neighbor": 0.9119502978081514,
+      "rchain_neighbor": 0.7577365892804385
+    }
+  },
+  "shot": {
+    "vbd": {
+      "V1M1_VBDShotLvl_T1": {
+        "eta_target": 8.47,
+        "beta_target": 14.25,
+        "eta_fit": 8.472963546142028,
+        "beta_fit": 14.244465420596498,
+        "vmin_reference": 6.46,
+        "below_reference_rate": 0.019057142857142856
+      },
+      "V1M1_VBDShotLvl_T2": {
+        "eta_target": 10.61,
+        "beta_target": 17.56,
+        "eta_fit": 10.617973325800051,
+        "beta_fit": 17.426139008046896,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.014285714285714285
+      },
+      "V1M1_VBDShotLvl_T3": {
+        "eta_target": 12.58,
+        "beta_target": 18.21,
+        "eta_fit": 12.590921632305378,
+        "beta_fit": 18.48238639458334,
+        "vmin_reference": 9.4,
+        "below_reference_rate": 0.0032285714285714287
+      },
+      "V1M1_VBDShotLvl_T4": {
+        "eta_target": 14.66,
+        "beta_target": 20.63,
+        "eta_fit": 14.641533824956461,
+        "beta_fit": 20.82759182014315,
+        "vmin_reference": 11.94,
+        "below_reference_rate": 0.012571428571428572
+      },
+      "V2M2_VBDShotLvl_T1": {
+        "eta_target": 8.1,
+        "beta_target": 18.06,
+        "eta_fit": 8.099840168891845,
+        "beta_fit": 17.80834657894223,
+        "vmin_reference": 6.25,
+        "below_reference_rate": 0.010342857142857143
+      },
+      "V2M2_VBDShotLvl_T2": {
+        "eta_target": 8.51,
+        "beta_target": 17.91,
+        "eta_fit": 8.484563133152438,
+        "beta_fit": 17.391818601782575,
+        "vmin_reference": 7.3,
+        "below_reference_rate": 0.07111428571428571
+      },
+      "V2M2_VBDShotLvl_T3": {
+        "eta_target": 11.04,
+        "beta_target": 20.58,
+        "eta_fit": 11.009498050886059,
+        "beta_fit": 20.06910413259464,
+        "vmin_reference": 9.4,
+        "below_reference_rate": 0.03974285714285714
+      },
+      "V2M2_VBDShotLvl_T4": {
+        "eta_target": 12.68,
+        "beta_target": 26.48,
+        "eta_fit": 12.679645936535064,
+        "beta_fit": 26.52318553231823,
+        "vmin_reference": 11.08,
+        "below_reference_rate": 0.0278
+      },
+      "V3M3_VBDShotLvl_T1": {
+        "eta_target": 9.81,
+        "beta_target": 20.5,
+        "eta_fit": 9.806573063223793,
+        "beta_fit": 20.652287591032167,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.034685714285714285
+      },
+      "V3M3_VBDShotLvl_T2": {
+        "eta_target": 8.38,
+        "beta_target": 22.55,
+        "eta_fit": 8.413648639112466,
+        "beta_fit": 23.500914233448682,
+        "vmin_reference": 7.3,
+        "below_reference_rate": 0.03202857142857143
+      },
+      "V3M3_VBDShotLvl_T3": {
+        "eta_target": 10.62,
+        "beta_target": 15.41,
+        "eta_fit": 10.628173792538409,
+        "beta_fit": 15.71237663003227,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.02242857142857143
+      },
+      "V3M3_VBDShotLvl_T4": {
+        "eta_target": 12.39,
+        "beta_target": 15.19,
+        "eta_fit": 12.380455933738757,
+        "beta_fit": 15.417075774286872,
+        "vmin_reference": 8.35,
+        "below_reference_rate": 0.0017714285714285714
+      },
+      "V3M3_VBDShotLvl_T5": {
+        "eta_target": 8.94,
+        "beta_target": 18.81,
+        "eta_fit": 8.953994877636257,
+        "beta_fit": 19.303623790717495,
+        "vmin_reference": 7.51,
+        "below_reference_rate": 0.03154285714285714
+      },
+      "V3M3_VBDShotLvl_T6": {
+        "eta_target": 9.51,
+        "beta_target": 20.13,
+        "eta_fit": 9.491468016298194,
+        "beta_fit": 20.114794360950718,
+        "vmin_reference": 7.93,
+        "below_reference_rate": 0.0262
+      },
+      "V3M3_VBDShotLvl_T7": {
+        "eta_target": 10.78,
+        "beta_target": 17.59,
+        "eta_fit": 10.745214053283348,
+        "beta_fit": 17.320465860980395,
+        "vmin_reference": 8.14,
+        "below_reference_rate": 0.0078
+      },
+      "V4M4_VBDShotLvl_T1": {
+        "eta_target": 10.31,
+        "beta_target": 15.99,
+        "eta_fit": 10.28955973599074,
+        "beta_fit": 16.29041588151162,
+        "vmin_reference": 7.91,
+        "below_reference_rate": 0.01302857142857143
+      },
+      "V4M4_VBDShotLvl_T2": {
+        "eta_target": 9.08,
+        "beta_target": 18.3,
+        "eta_fit": 9.096416958773288,
+        "beta_fit": 18.66616438150846,
+        "vmin_reference": 7.2,
+        "below_reference_rate": 0.013857142857142858
+      },
+      "V4M4_VBDShotLvl_T3": {
+        "eta_target": 10.53,
+        "beta_target": 19.96,
+        "eta_fit": 10.547155535470935,
+        "beta_fit": 20.14587306134804,
+        "vmin_reference": 8.52,
+        "below_reference_rate": 0.014171428571428571
+      },
+      "V4M4_VBDShotLvl_T4": {
+        "eta_target": 11.54,
+        "beta_target": 21.15,
+        "eta_fit": 11.610819840711928,
+        "beta_fit": 22.310389215577587,
+        "vmin_reference": 9.44,
+        "below_reference_rate": 0.010971428571428571
+      }
+    },
+    "rchain": {
+      "V1_RChainShotLvl_T1": {
+        "mean_target": 555000.0,
+        "std_target": 21000.0,
+        "mean_actual": 555333.0935723215,
+        "std_actual": 24941.09957016789
+      },
+      "V1_RChainShotLvl_T2": {
+        "mean_target": 551000.0,
+        "std_target": 20000.0,
+        "mean_actual": 551953.64378125,
+        "std_actual": 23803.54458628906
+      },
+      "V2_RChainShotLvl_T1": {
+        "mean_target": 518000.0,
+        "std_target": 22000.0,
+        "mean_actual": 517504.6245026786,
+        "std_actual": 22818.05737471084
+      },
+      "V2_RChainShotLvl_T2": {
+        "mean_target": 509000.0,
+        "std_target": 18000.0,
+        "mean_actual": 508625.7411053571,
+        "std_actual": 20010.950617049682
+      },
+      "V3_RChainShotLvl_T1": {
+        "mean_target": 505000.0,
+        "std_target": 22000.0,
+        "mean_actual": 503136.74136964284,
+        "std_actual": 21837.246564653473
+      },
+      "V3_RChainShotLvl_T2": {
+        "mean_target": 495000.0,
+        "std_target": 23000.0,
+        "mean_actual": 495307.6626428571,
+        "std_actual": 24615.11901199274
+      },
+      "V4_RChainShotLvl_T1": {
+        "mean_target": 476000.0,
+        "std_target": 23000.0,
+        "mean_actual": 477498.59538571426,
+        "std_actual": 24237.692716808462
+      },
+      "V4_RChainShotLvl_T2": {
+        "mean_target": 462000.0,
+        "std_target": 23000.0,
+        "mean_actual": 461621.4312401786,
+        "std_actual": 25992.54524162435
+      }
+    },
+    "correlations": {
+      "vbd_same_layer": 0.6380194995329644,
+      "vbd_cross_layer": 0.18419560612289443,
+      "rchain_same_test_cross_layer": 0.5067783635410592,
+      "rchain_same_layer_cross_test": 0.29158872124469054,
+      "vbd_neighbor": 0.7695391089425915,
+      "rchain_neighbor": 0.678450839868673
+    }
+  },
+  "per_wafer": [
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.023809523809523808,
+      "reliability_fail_rate": 0.2714285714285714
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.05952380952380952
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.058333333333333334,
+      "reliability_fail_rate": 0.3047619047619048
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.12976190476190477
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.02857142857142857
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.07380952380952381
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.017857142857142856,
+      "reliability_fail_rate": 0.12261904761904761
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.1869047619047619
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.023809523809523808,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.08452380952380953,
+      "reliability_fail_rate": 0.14166666666666666
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.07857142857142857
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_001",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.023809523809523808
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.02023809523809524,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.15119047619047618,
+      "reliability_fail_rate": 0.37023809523809526
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.02142857142857143,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.047619047619047616
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.06904761904761905
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.06785714285714285
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.08452380952380953
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.013095238095238096,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.023809523809523808,
+      "reliability_fail_rate": 0.1630952380952381
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_002",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.047619047619047616
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.02738095238095238
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.08095238095238096
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.034523809523809526
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.1357142857142857
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.030952380952380953
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.10833333333333334
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.04285714285714286,
+      "reliability_fail_rate": 0.10119047619047619
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.01904761904761905,
+      "reliability_fail_rate": 0.04523809523809524
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.030952380952380953
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0380952380952381,
+      "reliability_fail_rate": 0.09285714285714286
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.05357142857142857
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.14404761904761904
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.06904761904761905,
+      "reliability_fail_rate": 0.12738095238095237
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.02023809523809524,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.02619047619047619,
+      "reliability_fail_rate": 0.05
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.017857142857142856,
+      "reliability_fail_rate": 0.05119047619047619
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.058333333333333334
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_003",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.036904761904761905
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.02261904761904762
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0380952380952381,
+      "reliability_fail_rate": 0.08095238095238096
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.02023809523809524,
+      "reliability_fail_rate": 0.1761904761904762
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.09642857142857143
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.10833333333333334
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0380952380952381
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.0761904761904762
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.05238095238095238
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.11190476190476191
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05238095238095238
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.023809523809523808,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.023809523809523808
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_004",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02857142857142857
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.041666666666666664
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.011904761904761904
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.08452380952380953
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.016666666666666666
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.02976190476190476,
+      "reliability_fail_rate": 0.08928571428571429
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.01904761904761905,
+      "reliability_fail_rate": 0.1357142857142857
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.2571428571428571
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.02619047619047619,
+      "reliability_fail_rate": 0.13333333333333333
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.06666666666666667
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.02738095238095238,
+      "reliability_fail_rate": 0.11428571428571428
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.20238095238095238
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.08095238095238096
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.1130952380952381
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.02142857142857143,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.1
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_005",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.04642857142857143,
+      "reliability_fail_rate": 0.325
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05119047619047619
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.17142857142857143
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.01904761904761905,
+      "reliability_fail_rate": 0.09761904761904762
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.09166666666666666
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.14642857142857144
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.1773809523809524
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.10714285714285714
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.09285714285714286
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05714285714285714
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.09761904761904762
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.21428571428571427
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.060714285714285714
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.075
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.036904761904761905,
+      "reliability_fail_rate": 0.075
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.02857142857142857,
+      "reliability_fail_rate": 0.07380952380952381
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.030952380952380953,
+      "reliability_fail_rate": 0.06666666666666667
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_006",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.02261904761904762,
+      "reliability_fail_rate": 0.11071428571428571
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.03214285714285714,
+      "reliability_fail_rate": 0.14404761904761904
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.08214285714285714,
+      "reliability_fail_rate": 0.12142857142857143
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.09761904761904762,
+      "reliability_fail_rate": 0.2785714285714286
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0869047619047619
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.11190476190476191
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.11428571428571428
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.09761904761904762
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.02857142857142857,
+      "reliability_fail_rate": 0.12857142857142856
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.034523809523809526,
+      "reliability_fail_rate": 0.06785714285714285
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.1988095238095238
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.041666666666666664
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0380952380952381
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.07261904761904762
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_007",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.02142857142857143,
+      "reliability_fail_rate": 0.15476190476190477
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04642857142857143
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.030952380952380953,
+      "reliability_fail_rate": 0.10595238095238095
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.09404761904761905
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.058333333333333334
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.09285714285714286
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05714285714285714
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.013095238095238096,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.0380952380952381
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05357142857142857
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.08214285714285714
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.16547619047619047
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.01904761904761905,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_008",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.09761904761904762
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.023809523809523808
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.06904761904761905
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.07738095238095238
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.016666666666666666,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.03214285714285714,
+      "reliability_fail_rate": 0.09761904761904762
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.06428571428571428,
+      "reliability_fail_rate": 0.06785714285714285
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.31666666666666665
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.14642857142857144
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.03214285714285714
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.075
+    },
+    {
+      "lot": "lot_009",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.09523809523809523
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.12023809523809524
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.08214285714285714,
+      "reliability_fail_rate": 0.19166666666666668
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.09404761904761905
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.1595238095238095
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.055952380952380955
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.03571428571428571,
+      "reliability_fail_rate": 0.05714285714285714
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.04285714285714286
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05238095238095238
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.1357142857142857
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.016666666666666666
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.02261904761904762,
+      "reliability_fail_rate": 0.20952380952380953
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.011904761904761904
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_010",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.023809523809523808
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.1380952380952381
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.0988095238095238
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.039285714285714285,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.030952380952380953
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.2119047619047619
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.06904761904761905
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.04047619047619048
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.05238095238095238
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.125
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.19047619047619047
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.10952380952380952
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.10119047619047619
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.04285714285714286,
+      "reliability_fail_rate": 0.05714285714285714
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.04523809523809524,
+      "reliability_fail_rate": 0.22380952380952382
+    },
+    {
+      "lot": "lot_011",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.14047619047619048
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.1392857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.06666666666666667,
+      "reliability_fail_rate": 0.08928571428571429
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.036904761904761905,
+      "reliability_fail_rate": 0.06904761904761905
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.13095238095238096
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05119047619047619
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.02619047619047619,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.016666666666666666
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.04642857142857143
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.08452380952380953
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.07976190476190476
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.16071428571428573,
+      "reliability_fail_rate": 0.17261904761904762
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_012",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.09166666666666666
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.07738095238095238
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.12857142857142856
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.055952380952380955,
+      "reliability_fail_rate": 0.1738095238095238
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.07976190476190476
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0380952380952381
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.07142857142857142
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.04523809523809524
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.14761904761904762
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.09285714285714286
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.055952380952380955
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.04047619047619048,
+      "reliability_fail_rate": 0.06785714285714285
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.10833333333333334
+    },
+    {
+      "lot": "lot_013",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.07261904761904762
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.02738095238095238
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.011904761904761904,
+      "reliability_fail_rate": 0.05714285714285714
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.07738095238095238
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.07857142857142857
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.1773809523809524
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.011904761904761904,
+      "reliability_fail_rate": 0.16904761904761906
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.02142857142857143,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02261904761904762
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.016666666666666666
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04285714285714286
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_014",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.06666666666666667,
+      "reliability_fail_rate": 0.16904761904761906
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.05238095238095238
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.015476190476190477
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.05952380952380952
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.05952380952380952
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.02857142857142857
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02857142857142857
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.04404761904761905
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.030952380952380953
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.06190476190476191,
+      "reliability_fail_rate": 0.08095238095238096
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.039285714285714285,
+      "reliability_fail_rate": 0.20238095238095238
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.11071428571428571
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.030952380952380953
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_015",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.02738095238095238
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.023809523809523808,
+      "reliability_fail_rate": 0.055952380952380955
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.19404761904761905
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.039285714285714285
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.11071428571428571
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.14285714285714285
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.013095238095238096,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.02976190476190476,
+      "reliability_fail_rate": 0.09166666666666666
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.058333333333333334,
+      "reliability_fail_rate": 0.18452380952380953
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02976190476190476
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.014285714285714285,
+      "reliability_fail_rate": 0.13452380952380952
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.11785714285714285,
+      "reliability_fail_rate": 0.16547619047619047
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.04404761904761905,
+      "reliability_fail_rate": 0.35
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.05952380952380952
+    },
+    {
+      "lot": "lot_016",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05952380952380952
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.04285714285714286
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02738095238095238
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04880952380952381
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.20714285714285716
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.02976190476190476,
+      "reliability_fail_rate": 0.06190476190476191
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.014285714285714285
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.008333333333333333
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.02976190476190476,
+      "reliability_fail_rate": 0.10833333333333334
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.060714285714285714
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.04047619047619048
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02619047619047619
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0761904761904762
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.05476190476190476,
+      "reliability_fail_rate": 0.09642857142857143
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.02857142857142857,
+      "reliability_fail_rate": 0.10119047619047619
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0869047619047619
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.07142857142857142
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.11904761904761904
+    },
+    {
+      "lot": "lot_017",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.04285714285714286
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.060714285714285714
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.02261904761904762,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.002380952380952381
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.20595238095238094
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.005952380952380952
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.10476190476190476
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.13095238095238096
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.10595238095238095,
+      "reliability_fail_rate": 0.30833333333333335
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.06547619047619048
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.041666666666666664
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.009523809523809525
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.015476190476190477,
+      "reliability_fail_rate": 0.04523809523809524
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.034523809523809526,
+      "reliability_fail_rate": 0.060714285714285714
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.08214285714285714
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.04880952380952381,
+      "reliability_fail_rate": 0.09285714285714286
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.0380952380952381,
+      "reliability_fail_rate": 0.12142857142857143
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02261904761904762
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.07380952380952381
+    },
+    {
+      "lot": "lot_018",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.03571428571428571,
+      "reliability_fail_rate": 0.05119047619047619
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.08452380952380953,
+      "reliability_fail_rate": 0.18214285714285713
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0380952380952381,
+      "reliability_fail_rate": 0.17976190476190476
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.04404761904761905,
+      "reliability_fail_rate": 0.08214285714285714
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.036904761904761905,
+      "reliability_fail_rate": 0.30714285714285716
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.08095238095238096
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.013095238095238096
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.03571428571428571
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.1392857142857143
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0380952380952381,
+      "reliability_fail_rate": 0.055952380952380955
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0011904761904761906
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.0035714285714285713,
+      "reliability_fail_rate": 0.034523809523809526
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.007142857142857143
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.05
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.004761904761904762,
+      "reliability_fail_rate": 0.04642857142857143
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.005952380952380952,
+      "reliability_fail_rate": 0.02023809523809524
+    },
+    {
+      "lot": "lot_019",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.030952380952380953,
+      "reliability_fail_rate": 0.09642857142857143
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_01",
+      "yield_fail_rate": 0.02738095238095238,
+      "reliability_fail_rate": 0.2642857142857143
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_02",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_03",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.08333333333333333
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_04",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.10595238095238095
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_05",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0630952380952381
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_06",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.0
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_07",
+      "yield_fail_rate": 0.009523809523809525,
+      "reliability_fail_rate": 0.01904761904761905
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_08",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.06666666666666667
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_09",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.004761904761904762
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_10",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.017857142857142856
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_11",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.0035714285714285713
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_12",
+      "yield_fail_rate": 0.007142857142857143,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_13",
+      "yield_fail_rate": 0.010714285714285714,
+      "reliability_fail_rate": 0.05476190476190476
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_14",
+      "yield_fail_rate": 0.008333333333333333,
+      "reliability_fail_rate": 0.010714285714285714
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_15",
+      "yield_fail_rate": 0.02142857142857143,
+      "reliability_fail_rate": 0.10476190476190476
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_16",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.03333333333333333
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_17",
+      "yield_fail_rate": 0.0,
+      "reliability_fail_rate": 0.025
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_18",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.0761904761904762
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_19",
+      "yield_fail_rate": 0.12857142857142856,
+      "reliability_fail_rate": 0.2392857142857143
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_20",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.02142857142857143
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_21",
+      "yield_fail_rate": 0.0011904761904761906,
+      "reliability_fail_rate": 0.04642857142857143
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_22",
+      "yield_fail_rate": 0.002380952380952381,
+      "reliability_fail_rate": 0.12023809523809524
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_23",
+      "yield_fail_rate": 0.0880952380952381,
+      "reliability_fail_rate": 0.16547619047619047
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_24",
+      "yield_fail_rate": 0.025,
+      "reliability_fail_rate": 0.02857142857142857
+    },
+    {
+      "lot": "lot_020",
+      "wafer": "wafer_25",
+      "yield_fail_rate": 0.08095238095238096,
+      "reliability_fail_rate": 0.1130952380952381
+    }
+  ]
+}

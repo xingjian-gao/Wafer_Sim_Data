@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "n_lots": 20,
+  "n_wafers_per_lot": 25,
+  "geometry_csv": "./wafer_geo_13x10_shot_3x4_die.csv",
+  "shot_die_rows": 4,
+  "shot_die_cols": 3,
+  "output_root": "./wafer_sim_output_v3",
+  "save_mat": true,
+  "save_figures": true,
+  "dpi": 150,
+  "shot_operator": "site",
+  "yield_fail_target": 0.01,
+  "rel_fail_given_yield_pass": 0.05,
+  "open_defect_probability": 0.0005,
+  "open_resistance_multiplier": [
+    2.0,
+    5.0
+  ],
+  "r_yield_reference_quantile": 0.999,
+  "rel_p_vbd": 8.0,
+  "rel_p_rchain": 3.0,
+  "rel_weight_vbd": 0.6,
+  "rel_hidden_sigma": 0.04,
+  "rel_noise_sigma": 0.04,
+  "gp_shared_length": 0.34,
+  "gp_ind_length": 0.2,
+  "blob_variance": 0.25,
+  "blob_count": [
+    2,
+    5
+  ],
+  "blob_width": [
+    0.18,
+    0.42
+  ],
+  "edge_bias": 0.35,
+  "v_var": {
+    "common": 0.08,
+    "family": 0.12,
+    "layer": 0.45,
+    "individual": 0.2,
+    "lot": 0.05,
+    "wafer": 0.03,
+    "noise": 0.07
+  },
+  "r_var": {
+    "common": 0.08,
+    "family": 0.12,
+    "layer": 0.15,
+    "test": 0.4,
+    "individual": 0.1,
+    "lot": 0.05,
+    "wafer": 0.03,
+    "noise": 0.07
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "vbd": [
+    {
+      "name": "V1M1_VBDShotLvl_T1",
+      "vmin": 6.46,
+      "eta": 8.47,
+      "beta": 14.25,
+      "source": "Derived"
+    },
+    {
+      "name": "V1M1_VBDShotLvl_T2",
+      "vmin": 8.35,
+      "eta": 10.61,
+      "beta": 17.56,
+      "source": "Derived"
+    },
+    {
+      "name": "V1M1_VBDShotLvl_T3",
+      "vmin": 9.4,
+      "eta": 12.58,
+      "beta": 18.21,
+      "source": "Derived"
+    },
+    {
+      "name": "V1M1_VBDShotLvl_T4",
+      "vmin": 11.94,
+      "eta": 14.66,
+      "beta": 20.63,
+      "source": "Fabricated"
+    },
+    {
+      "name": "V2M2_VBDShotLvl_T1",
+      "vmin": 6.25,
+      "eta": 8.1,
+      "beta": 18.06,
+      "source": "Derived"
+    },
+    {
+      "name": "V2M2_VBDShotLvl_T2",
+      "vmin": 7.3,
+      "eta": 8.51,
+      "beta": 17.91,
+      "source": "Derived"
+    },
+    {
+      "name": "V2M2_VBDShotLvl_T3",
+      "vmin": 9.4,
+      "eta": 11.04,
+      "beta": 20.58,
+      "source": "Derived"
+    },
+    {
+      "name": "V2M2_VBDShotLvl_T4",
+      "vmin": 11.08,
+      "eta": 12.68,
+      "beta": 26.48,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T1",
+      "vmin": 8.35,
+      "eta": 9.81,
+      "beta": 20.5,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T2",
+      "vmin": 7.3,
+      "eta": 8.38,
+      "beta": 22.55,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T3",
+      "vmin": 8.35,
+      "eta": 10.62,
+      "beta": 15.41,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T4",
+      "vmin": 8.35,
+      "eta": 12.39,
+      "beta": 15.19,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T5",
+      "vmin": 7.51,
+      "eta": 8.94,
+      "beta": 18.81,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T6",
+      "vmin": 7.93,
+      "eta": 9.51,
+      "beta": 20.13,
+      "source": "Derived"
+    },
+    {
+      "name": "V3M3_VBDShotLvl_T7",
+      "vmin": 8.14,
+      "eta": 10.78,
+      "beta": 17.59,
+      "source": "Derived"
+    },
+    {
+      "name": "V4M4_VBDShotLvl_T1",
+      "vmin": 7.91,
+      "eta": 10.31,
+      "beta": 15.99,
+      "source": "Fabricated"
+    },
+    {
+      "name": "V4M4_VBDShotLvl_T2",
+      "vmin": 7.2,
+      "eta": 9.08,
+      "beta": 18.3,
+      "source": "Fabricated"
+    },
+    {
+      "name": "V4M4_VBDShotLvl_T3",
+      "vmin": 8.52,
+      "eta": 10.53,
+      "beta": 19.96,
+      "source": "Fabricated"
+    },
+    {
+      "name": "V4M4_VBDShotLvl_T4",
+      "vmin": 9.44,
+      "eta": 11.54,
+      "beta": 21.15,
+      "source": "Fabricated"
+    }
+  ],
+  "rchain": [
+    {
+      "name": "V1_RChainShotLvl_T1",
+      "mean": 555000,
+      "std": 21000,
+      "source": "Derived"
+    },
+    {
+      "name": "V1_RChainShotLvl_T2",
+      "mean": 551000,
+      "std": 20000,
+      "source": "Derived"
+    },
+    {
+      "name": "V2_RChainShotLvl_T1",
+      "mean": 518000,
+      "std": 22000,
+      "source": "Derived"
+    },
+    {
+      "name": "V2_RChainShotLvl_T2",
+      "mean": 509000,
+      "std": 18000,
+      "source": "Derived"
+    },
+    {
+      "name": "V3_RChainShotLvl_T1",
+      "mean": 505000,
+      "std": 22000,
+      "source": "Derived"
+    },
+    {
+      "name": "V3_RChainShotLvl_T2",
+      "mean": 495000,
+      "std": 23000,
+      "source": "Derived"
+    },
+    {
+      "name": "V4_RChainShotLvl_T1",
+      "mean": 476000,
+      "std": 23000,
+      "source": "Fabricated"
+    },
+    {
+      "name": "V4_RChainShotLvl_T2",
+      "mean": 462000,
+      "std": 23000,
+      "source": "Fabricated"
+    }
+  ]
+}
